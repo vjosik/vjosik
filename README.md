@@ -1,6 +1,6 @@
 # Hey 👋
 
-My name is Igor and I'm a Junior Frontend Developer from Ukraine 🇺🇦
+My name is Ihor and I'm a Junior Frontend Developer from Ukraine 🇺🇦
 
 ---
 
